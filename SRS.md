@@ -36,5 +36,8 @@
 3. Payment Processing: It is assumed that the payment processing system integrated into the rental platform operates securely and reliably, handling 
    transactions without significant interruptions or errors.
 
+## Use Case
+
+
 
 
