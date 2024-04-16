@@ -48,6 +48,26 @@
 
 ## Use Case
 
+ * Brief Description:<br>
+  The System allows user to rent a car
+*  Primary Actor:<br>
+  Admin
+*  Secondary Actor:<br>
+  Customer
+*  Precondition: The customer and the admin has to Log in<br>
+*  Main Flow:<br>
+  1-The admin can add new cars to allow the user to rent them<br>
+  2-The admin can manage bookung by canceling the book or else<br>
+  3-The system display a list of cars to rent it by the user<br>
+  4-The User can search for a car to rent it<br>
+  5-The user makes booking<br>
+  6-The user choose the payment method<br>
+*  Postconditions:<br>
+  1-The System has displayed the search bar based on keywords provided<br>
+  2-The system displays cars available at the moment<br>
+*  Alternative Flow:<br>
+   None
+
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/27728818-976d-4d87-81fa-d646517c66be)
 
 
