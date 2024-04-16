@@ -1,11 +1,11 @@
 ##Table Of Contents
 1. [Introduction](#Introduction)
-2. [Functional Requirements] (#Functional Requirements)
-3. [Quality Attributes](#Quality Attributes)
+2. [Functional Requirements](#Functional_Requirements)
+3. [Quality Attributes](#Quality_Attributes)
 4. [Constraints](#Constraints)
-5. [Actors/ Roles](#Actors/ Roles)
+5. [Actors/ Roles](#Actors/_Roles)
 6. [Assumptions](#Assumptions)
-7. [Use Case](#Use Case)
+7. [Use Case](#Use_Case)
 
 
 ## Introduction
