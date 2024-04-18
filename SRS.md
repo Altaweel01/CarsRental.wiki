@@ -13,6 +13,11 @@
   The Online Car Rental System is a web-based platform designed to facilitate the convenient and efficient renting of vehicles for various purposes. This 
   system aims to provide users with a seamless experience in searching, booking, and managing their car rental transactions.
 
+## Actors/ Roles 
+
+* Customer: The primary actor who interacts with the system to search for available cars.
+* Admin: Responsible for managing the car rental system.
+
 ## Functional Requirements
 
 1. Users should be able to create accounts by providing necessary details such as name, email, contact information, and password.
@@ -33,11 +38,6 @@
 
 1. The system must comply with local,  including licensing, insurance, and data protection laws.
 2. The system must ensure the security of user data, including personal information and payment details.
-
-## Actors/ Roles 
-
-* Customer: The primary actor who interacts with the system to search for available cars.
-* Admin: Responsible for managing the car rental system.
 
 ## Assumptions
 
