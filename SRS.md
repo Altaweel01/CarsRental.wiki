@@ -48,12 +48,8 @@
 
 ## Use Case
 
-Context diagram
- 
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/c0e2a48d-b8b0-43a7-9889-441deaadfa16)
 
-
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/27728818-976d-4d87-81fa-d646517c66be)
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/e13353dd-8659-46a7-86c2-c3b48da4bb6a)
 
 
 
