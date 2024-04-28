@@ -6,7 +6,7 @@
 5. [Constraints](#Constraints)
 6. [Assumptions](#Assumptions)
 7. [Use Case](#Use_Case)
-
+8. [Context diagram](#Context_diagram)
 
 ## Introduction
 
@@ -55,5 +55,7 @@
 
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/5b5aa7d6-aba7-4fbe-b01d-7df82f363ec1)
 
-
+**Customer Management:** Handles processes related to customer interactions, such as account creation, login, and profile management.<br>
+**Car Management:** Manages processes related to car inventory, including adding new cars, updating car details, and removing cars from inventory.<br>
+**Booking Management:** Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.<br>
 
