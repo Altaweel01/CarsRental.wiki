@@ -1,12 +1,13 @@
 ## Table Of Contents
 1. [Introduction](#Introduction)
 2. [Actors/ Roles](#Actors/_Roles)
-3. [Functional Requirements](#Functional_Requirements)
-4. [Quality Attributes](#Quality_Attributes)
-5. [Constraints](#Constraints)
-6. [Assumptions](#Assumptions)
-7. [Use Case](#Use_Case)
-8. [Context diagram](#Context_diagram)
+3. [Context diagram](#Context_diagram)
+4. [Functional Requirements](#Functional_Requirements)
+5. [Quality Attributes](#Quality_Attributes)
+6. [Constraints](#Constraints)
+7. [Assumptions](#Assumptions)
+8. [Use Case](#Use_Case)
+
 
 ## Introduction
 
@@ -17,6 +18,15 @@
 
 * Customer: The primary actor who interacts with the system to search for available cars.
 * Admin: Responsible for managing the car rental system.
+
+
+## Context diagram
+
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/5b5aa7d6-aba7-4fbe-b01d-7df82f363ec1)
+
+**Customer Management:** Handles processes related to customer interactions, such as account creation, login, and profile management.<br>
+**Car Management:** Manages processes related to car inventory, including adding new cars, updating car details, and removing cars from inventory.<br>
+**Booking Management:** Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.<br>
 
 ## Functional Requirements
 
@@ -51,11 +61,5 @@
 
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/e13353dd-8659-46a7-86c2-c3b48da4bb6a)
 
-## Context diagram
 
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/5b5aa7d6-aba7-4fbe-b01d-7df82f363ec1)
-
-**Customer Management:** Handles processes related to customer interactions, such as account creation, login, and profile management.<br>
-**Car Management:** Manages processes related to car inventory, including adding new cars, updating car details, and removing cars from inventory.<br>
-**Booking Management:** Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.<br>
 
