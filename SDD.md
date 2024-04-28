@@ -6,4 +6,4 @@ The Online Car Rental System organizes data using a relational database. It stor
 
 _**Sequence Diagram:**_
 
-![9d74b4b9-c770-4ffc-a094-b107ac3ac9af](https://github.com/Altaweel01/CarsRental/assets/163130636/2a4cffe3-a585-4b47-b7ab-57f153ac61a7)
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/e62355b4-a07e-41c6-9b80-ea4023c69de3)
