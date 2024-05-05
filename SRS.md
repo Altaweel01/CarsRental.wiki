@@ -59,7 +59,10 @@
 ## Use Case
 
 
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/e13353dd-8659-46a7-86c2-c3b48da4bb6a)
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/e13353dd-8659-46a7-86c2-c3b48da4bb6a)<br>
+
+**Customer:** Represents individuals who interact with the car rental system as customers.<br>
+**Admin:** Represents administrative users who manage the car rental system.
 
 
 
