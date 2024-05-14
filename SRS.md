@@ -20,6 +20,7 @@
 * Customer: The primary actor who interacts with the system to search for available cars.
 * Admin: Responsible for managing the car rental system.
 <br>
+
 ## Context diagram
 
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/5b5aa7d6-aba7-4fbe-b01d-7df82f363ec1)
