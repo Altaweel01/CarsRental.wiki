@@ -13,13 +13,12 @@
 
   The Online Car Rental System is a web-based platform designed to facilitate the convenient and efficient renting of vehicles for various purposes. This 
   system aims to provide users with a seamless experience in searching, booking, and managing their car rental transactions.
-
+<br>
 ## Actors/ Roles 
 
 * Customer: The primary actor who interacts with the system to search for available cars.
 * Admin: Responsible for managing the car rental system.
-
-
+<br>
 ## Context diagram
 
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/5b5aa7d6-aba7-4fbe-b01d-7df82f363ec1)
@@ -27,6 +26,16 @@
 **Customer Management:** Handles processes related to customer interactions, such as account creation, login, and profile management.<br>
 **Car Management:** Manages processes related to car inventory, including adding new cars, updating car details, and removing cars from inventory.<br>
 **Booking Management:** Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.<br>
+<br>
+## Use Case
+
+
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/e13353dd-8659-46a7-86c2-c3b48da4bb6a)<br>
+
+**Customer:** Represents individuals who interact with the car rental system as customers.<br>
+**Admin:** Represents administrative users who manage the car rental system.
+
+
 
 ## Functional Requirements
 
@@ -56,13 +65,7 @@
 3. Payment Processing: It is assumed that the payment processing system integrated into the rental platform operates securely and reliably, handling 
    transactions without significant interruptions or errors.
 
-## Use Case
 
-
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/e13353dd-8659-46a7-86c2-c3b48da4bb6a)<br>
-
-**Customer:** Represents individuals who interact with the car rental system as customers.<br>
-**Admin:** Represents administrative users who manage the car rental system.
 
 
 
