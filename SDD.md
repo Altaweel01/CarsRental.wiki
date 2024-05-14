@@ -1,3 +1,9 @@
+
+
+## System Architecture
+
+The Online Car Rental System is a web-based platform designed to streamline the process of renting vehicles for various purposes. It provides users with a convenient and efficient way to search for, book, and manage car rental transactions, all from the comfort of their computer or mobile device.
+
 ## Data Design
 
 The Online Car Rental System organizes data using a relational database. It stores information like user profiles, vehicle inventory, rentals, and reservations. Each piece of data is neatly arranged in tables with clear connections between them. This setup ensures smooth operation and easy access to information for users. Security measures are also in place to protect sensitive data like user credentials and payments.
