@@ -4,6 +4,9 @@
 
 The Online Car Rental System is a web-based platform designed to streamline the process of renting vehicles for various purposes. It provides users with a convenient and efficient way to search for, book, and manage car rental transactions, all from the comfort of their computer or mobile device.<br>
  **Components:**<br>
+   User Management: Responsible for user authentication, registration, and profile management functionalities. It ensures secure access to the system and 
+   maintains user-specific data.<br>
+   
 
 
 ## Data Design
