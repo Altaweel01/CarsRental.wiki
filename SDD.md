@@ -7,9 +7,36 @@ The Software Design Document (SDD) presents a detailed description of the design
 ## System Architecture
 
 The Online Car Rental System is a web-based platform designed to streamline the process of renting vehicles for various purposes. It provides users with a convenient and efficient way to search for, book, and manage car rental transactions, all from the comfort of their computer or mobile device.<br>
- **Components:**<br>
-   User Management: Responsible for user authentication, registration, and profile management functionalities. It ensures secure access to the system and 
-   maintains user-specific data.<br>
+**Components:**<br>
+
+_**User Management:**_
+* Responsible for user authentication, registration, and profile management functionalities.
+*  Ensures secure access to the system and maintains user-specific data.
+*  Allows users to register, log in, manage their profiles, and handle account-related tasks securely.<br>
+
+_**Vehicle :**_
+
+   Stores and manages the inventory of vehicles available for rental, Provides functionalities for adding, editing, categorizing, and retrieving vehicle 
+   information.<br>
+
+_**Search Engine:**_
+
+   Empowers users to discover rental vehicles based on various criteria such as location, date, vehicle type, and amenities.
+
+_**Booking and Reservation System:**_
+
+   Allows users to search for available vehicles, make reservations, and confirm bookings.
+
+_**User Interface (UI):**_
+
+   Represents the frontend components of the system, including web pages, mobile applications, and interactive elements.
+
+_**API Layer:**_
+
+  *  Facilitates communication and data exchange between different system components.
+*    Exposes endpoints for accessing system functionalities, such as user authentication, vehicle search, and booking management.
+
+
    
 
 
