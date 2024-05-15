@@ -1,10 +1,10 @@
 ## Table Of Contents
 1. [Introduction](#Introduction)
-2. [Actors/ Roles](#Actors/_Roles)
-3. [Context diagram](#Context_diagram)
-4. [Use Case](#Use_Case)
-5. [Functional Requirements](#Functional_Requirements)
-6. [Quality Attributes](#Quality_Attributes)
+2. [Actors/ Roles](#Actors-Roles)
+3. [Context diagram](#Context-diagram)
+4. [Use Case](#Use-Case)
+5. [Functional Requirements](#Functional-Requirements)
+6. [Quality Attributes](#Quality-Attributes)
 7. [Constraints](#Constraints)
 8. [Assumptions](#Assumptions)
 
@@ -14,12 +14,12 @@
 
   The Online Car Rental System is a web-based platform designed to facilitate the convenient and efficient renting of vehicles for various purposes. This 
   system aims to provide users with a seamless experience in searching, booking, and managing their car rental transactions.
-<br>
+
 ## Actors/ Roles 
 
 * Customer: The primary actor who interacts with the system to search for available cars.
 * Admin: Responsible for managing the car rental system.
-<br>
+
 
 ## Context diagram
 
@@ -27,8 +27,8 @@
 
 **Customer Management:** Handles processes related to customer interactions, such as account creation, login, and profile management.<br>
 **Car Management:** Manages processes related to car inventory, including adding new cars, updating car details, and removing cars from inventory.<br>
-**Booking Management:** Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.<br>
-<br>
+**Booking Management:** Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.
+
 ## Use Case
 
 
