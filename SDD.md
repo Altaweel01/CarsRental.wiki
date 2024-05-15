@@ -1,4 +1,8 @@
+## Introduction
 
+The Cars Rental System vehicle rentals by offering a comprehensive platform for users to explore, and book vehicles for their transportation needs. With a diverse range of vehicles available.
+
+The Software Design Document (SDD) presents a detailed description of the design and architecture of the Car Rental System. This document serves as a blueprint for developers, testers, and stakeholders involved in the development, implementation, and maintenance of the system. It outlines the structure, components, and functionalities of the system, providing a comprehensive guide for its construction and future enhancements.
 
 ## System Architecture
 
