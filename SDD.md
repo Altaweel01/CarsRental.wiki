@@ -1,3 +1,5 @@
+## Table Of Content
+
 ## Introduction
 
 The Cars Rental System vehicle rentals by offering a comprehensive platform for users to explore, and book vehicles for their transportation needs. With a diverse range of vehicles available.
