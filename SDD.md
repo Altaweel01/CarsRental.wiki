@@ -64,6 +64,14 @@ _**API Layer:**_
   The Singleton pattern can ensure that certain components, such as the database connection pool or the user session manager, are instantiated only once 
   throughout the lifecycle of the application. This helps manage resources efficiently and ensures consistency in data access or user session management.
 
+## Design Phase
+
+_**Sequence Diagram:**_
+
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/55e540f7-0df6-4357-a3bf-c3badb9611e6)<br>
+
+## Class diagram
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/3b8ddcde-a0a4-49de-9ea5-88c96de6689b)
 # Principles
    In the realm of software development, adhering to fundamental design principles is paramount to the creation of robust, maintainable, and scalable 
    systems. 
@@ -86,13 +94,39 @@ _**API Layer:**_
 ## Data Design
 
 The Online Car Rental System organizes data using a relational database. It stores information like user profiles, vehicle inventory, rentals, and reservations. Each piece of data is neatly arranged in tables with clear connections between them. This setup ensures smooth operation and easy access to information for users. Security measures are also in place to protect sensitive data like user credentials and payments.
+## Welcome page <br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/b943c94d-38e2-474e-8090-e33fd584d64f)<br>
 
-## Design Phase
+## Login page<br>
 
-_**Sequence Diagram:**_
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/86e56ac1-f020-4afa-a0c7-ba7156490333)<br>
 
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/55e540f7-0df6-4357-a3bf-c3badb9611e6)<br>
+## Home page<br>
 
-## Class diagram
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/3b8ddcde-a0a4-49de-9ea5-88c96de6689b)
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/0bf65891-ca2f-4d05-90be-92393d7c3905)<br>
+
+## Car search page<br>
+
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/6659c18b-3db5-409d-9459-570f4c8a4602)<br>
+
+
+## Result page<br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/23df9ce3-be04-4deb-840f-378157619295)<br>
+
+
+
+## Generated UI Design<br>
+
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/295f98aa-7a70-43ce-af28-6b2bd317230e)<br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/7bebd0d1-1842-4b24-93c3-aef2bb76733e)<br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/f13b57c9-a299-43a9-b1ad-5b4e8c32ce46)<br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/45fe4ac4-30cd-46d0-a02b-d4b2bd5800c3)<br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/f1a8d081-683e-46a0-9c5d-95e26ff1f5d8)<br>
+
+
+
+
+
+
+
 
