@@ -128,8 +128,8 @@ The Online Car Rental System organizes data using a relational database. It stor
 ## Generated UI Design<br>
 
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/295f98aa-7a70-43ce-af28-6b2bd317230e)<br>
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/7bebd0d1-1842-4b24-93c3-aef2bb76733e)<br>
-![image](https://github.com/Altaweel01/CarsRental/assets/163130636/f13b57c9-a299-43a9-b1ad-5b4e8c32ce46)<br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/de1ef8f8-4b7f-4bcd-9978-f1c2fe86dd90)<br>
+![image](https://github.com/Altaweel01/CarsRental/assets/163130636/6a8af3b4-a84e-45a7-9a91-1b05db087423)<br>
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/45fe4ac4-30cd-46d0-a02b-d4b2bd5800c3)<br>
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/f1a8d081-683e-46a0-9c5d-95e26ff1f5d8)<br>
 
