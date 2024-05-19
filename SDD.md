@@ -1,4 +1,12 @@
-## Table Of Content
+## Table Of Contents
+1. [Introduction](#Introduction)
+2. [System Architecture](#System-Architecture)
+3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
+4. [Design Patterns](#Design-Patterns)
+5. [Design Phase](#Design-Phase)
+6. [Class diagram](#Class-diagram)
+7. [Data Design](#Data-Design)
+8. [Generated UI Design](#Generated-UI-Design)
 
 ## Introduction
 
