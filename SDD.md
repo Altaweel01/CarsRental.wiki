@@ -74,7 +74,7 @@ _**API Layer:**_
   The Singleton pattern can ensure that certain components, such as the database connection pool or the user session manager, are instantiated only once 
   throughout the lifecycle of the application. This helps manage resources efficiently and ensures consistency in data access or user session management.
 
-## Design Phase
+## Interaction
 
 _**Sequence Diagram:**_
 
