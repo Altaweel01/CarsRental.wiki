@@ -1,4 +1,8 @@
-## 1. Introduction
+## Table Of Contents
+1. [Introduction](#Introduction)
+2. [User Interface Overview](#User-Interface-Overview)
+
+## Introduction
 
 ***Overview of the Software***
 
@@ -12,7 +16,7 @@ This user guide serves as your comprehensive manual for navigating the Car Renta
 
 This guide is intended for individuals who wish to rent vehicles through the Car Rental System. No advanced technical skills are necessary, but basic familiarity with using web applications is assumed. Whether you're a solo traveler, a family on vacation, or a business professional in need of transportation, the Car Rental System is here to meet your needs.
 
-## 2. User Interface Overview
+## User Interface Overview
 
 ***Description of the Main Interface Elements***
 
