@@ -25,17 +25,31 @@
 
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/5b5aa7d6-aba7-4fbe-b01d-7df82f363ec1)
 
-**Customer Management:** Handles processes related to customer interactions, such as account creation, login, and profile management.<br>
-**Car Management:** Manages processes related to car inventory, including adding new cars, updating car details, and removing cars from inventory.<br>
-**Booking Management:** Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.
+Customer Management: Handles processes related to customer interactions, such as account creation, login, and profile management.<br>
+Car Management: Manages processes related to car inventory, including adding new cars, updating car details, and removing cars from inventory.<br>
+Booking Management: Handles processes related to booking management, including searching for available cars, making bookings, and managing booking details.
 
 ## Use Case
 
 
 ![image](https://github.com/Altaweel01/CarsRental/assets/163130636/42f96bb4-a3b6-4531-a832-f1dcf11afb13)<br>
 
-**Customer:** Represents individuals who interact with the car rental system as customers.<br>
-**Admin:** Represents administrative users who manage the car rental system.
+Customer: Represents individuals who interact with the car rental system as customers.<br>
+Admin: Represents administrative users who manage the car rental system.<br>
+
+
+
+## Use case table<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/fb3ee782-a6aa-458b-8401-20490481013e)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/2ac39d2d-9edd-4c02-83c4-67b7c1a4eaa2))<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/c16ad994-f1fb-49fe-bf90-3a5506a20df2)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/991ba4cc-3218-400e-b833-ff3de87c8645)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/6978a95a-1bfc-4aba-9a6e-8e4fbfafd5ae)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/ad0b6da5-19aa-48ad-a035-f03a2cc67486)<br>
+![image](https://github.com/omkh54564/car-rental/assets/73701780/a15a33f0-8c85-4052-9681-62fb9d1306c4)<br>
+
+
+
 
 
 
@@ -45,8 +59,7 @@
 2. The website should display a list of matching cars along with relevant details such as make, model, year, price, and availability.
 3. Users should be able to view detailed information and images of each car to make an informed decision.
 4. The website should display the total rental cost including any additional fees or taxes.
-5. The website should support secure online payment methods.
-6.  The website should send email/SMS notifications to users for important events such as booking confirmation, payment receipt, booking reminders, and 
+5. The website should support secure online payment methods.6.  The website should send email/SMS notifications to users for important events such as booking confirmation, payment receipt, booking reminders, and 
      cancellation updates.
 
 ## Quality Attributes
@@ -66,8 +79,3 @@
 2. Data Accuracy: The system assumes that the information provided about available cars, pricing, and rental terms is accurate and up to date. 
 3. Payment Processing: It is assumed that the payment processing system integrated into the rental platform operates securely and reliably, handling 
    transactions without significant interruptions or errors.
-
-
-
-
-
